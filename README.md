@@ -1,9 +1,7 @@
-I like open source and the systems that make software work.
+I like computers, open-source software, and figuring out how things work.
 
-Interested in systems programming, networking, distributed systems, and machine learning.
+Interested in systems programming, networking, distributed systems, and machine learning infrastructure.
 
-Currently building [flect](https://github.com/aakbarpour/flect), an independent verifier for AI-written patches, and maintaining [tanstack-sitemap](https://github.com/aakbarpour/tanstack-sitemap).
+Exploring C, Go, Rust, and Python.
 
-Exploring Rust, Go, C, and Python.
-
-[Website](https://akbarpour.dev) · [X](https://x.com/akbarpourdev)
+[X](https://x.com/akbarpourdev)
