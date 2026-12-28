@@ -4,4 +4,4 @@ Interested in systems programming, networking, distributed systems, and machine 
 
 Exploring C, Go, Rust, and Python.
 
-[X](https://x.com/akbarpourdev)
+[Website](https://akbarpour.dev) · [X](https://x.com/akbarpourdev) · [amir@akbarpour.dev](mailto:amir@akbarpour.dev)
