@@ -1,7 +1,9 @@
-I like computers, open-source software, and figuring out how things work.
+hey, I'm Amir :)
 
-Interested in systems programming, networking, distributed systems, and machine learning infrastructure.
+I like computers, the internet, and making things that might be useful to someone else.
 
-Exploring C, Go, Rust, and Python.
+I'm drawn to open source and figuring out how things work under the hood — systems, networks, and the infrastructure behind machine learning. Lately I've been exploring Go, Rust, C, and Python.
 
-[Website](https://akbarpour.dev) · [X](https://x.com/akbarpourdev) · [amir@akbarpour.dev](mailto:amir@akbarpour.dev)
+Feel free to say hi!
+
+[website](https://akbarpour.dev) · [X](https://x.com/akbarpourdev) · [amir@akbarpour.dev](mailto:amir@akbarpour.dev)
