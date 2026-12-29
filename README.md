@@ -2,7 +2,7 @@ hey, I'm Amir :)
 
 I like computers, the internet, and making things that might be useful to someone else.
 
-I'm curious about how things work under the hood — systems, networks, security, and the infrastructure behind machine learning. Lately I've been exploring Go, Rust, C, and Python.
+I'm curious about how things work under the hood — systems, networks, security, and the infrastructure behind machine learning. Lately I've been exploring Go, Rust, C++, and Python.
 
 Feel free to say hi!
 
